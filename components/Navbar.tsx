@@ -19,17 +19,14 @@ export default function Navbar() {
   }
   return (
     <nav className="flex items-center justify-between px-6 py-4 shadow bg-white sticky top-0 z-50">
-      <Link href="/" className="text-xl font-bold">🛒 ProductStore</Link>
+      <Link href="/" className="text-xl font-bold">
+        🛒 ProductStore
+      </Link>
 
       <div className="flex gap-4">
-        <button onClick={showAll}>
-          All Products
-        </button>
+        <button onClick={showAll}>All Products</button>
 
-        <button
-          onClick={showFavorites}
-          className="flex gap-1"
-        >
+        <button onClick={showFavorites} className="flex gap-1">
           ❤️ Favorites
           <span className="bg-red-500 text-white px-2 py-1 rounded-full text-xs">
             {favorites.length}
