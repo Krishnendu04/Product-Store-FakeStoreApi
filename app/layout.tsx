@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 
 import { Metadata } from "next";
 
+
 export const metadata: Metadata = {
   title: "Product Store",
   description: "Explore products with search, filter, favorites, and dark mode",

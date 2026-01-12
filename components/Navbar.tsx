@@ -24,9 +24,9 @@ export default function Navbar() {
       </Link>
 
       <div className="flex gap-4">
-        <button onClick={showAll}>All Products</button>
+        <button onClick={showAll} className="hover:scale-105">All Products</button>
 
-        <button onClick={showFavorites} className="flex gap-1">
+        <button onClick={showFavorites} className="flex gap-1 hover:scale-105">
           ❤️ Favorites
           <span className="bg-red-500 text-white px-2 py-1 rounded-full text-xs">
             {favorites.length}
